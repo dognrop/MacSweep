@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>MacSweep</string>
+<key>CFBundleExecutable</key><string>MacSweep</string>
+<key>CFBundleIdentifier</key><string>io.github.dognrop.MacSweep</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Cleaner.icns</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSDesktopFolderUsageDescription</key><string>扫描桌面顶层的截图和文件。</string>
+<key>NSDownloadsFolderUsageDescription</key><string>检查下载文件夹顶层的安装包和重复文件。</string>
+</dict></plist>
