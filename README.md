@@ -1,4 +1,23 @@
-# MacSweep
+<p align="center"><img src="Docs/logo.png" width="104" alt="MacSweep"></p>
+<h1 align="center">MacSweep</h1>
+<p align="center">Review desktop screenshots and downloads before moving them to Trash.<br>先看清，再清理。只处理你亲自勾选的文件。</p>
+<p align="center"><a href="https://github.com/dognrop/MacSweep/raw/refs/heads/main/Downloads/MacSweep-0.1.0-arm64.zip"><strong>下载 MacSweep 0.1.0 · Apple Silicon</strong></a>　·　macOS 13+　·　<a href="LICENSE">MIT</a></p>
+
+| 桌面截图 · Light | 下载与重复项 · Dark |
+|:---:|:---:|
+| ![Review desktop screenshots](Docs/screenshots.png) | ![Locked duplicates in full scan](Docs/downloads.png) |
+
+*The SwiftUI previews show sample files after manual selection. 截图使用模拟文件演示手动选择，程序默认不勾选任何文件。*
+
+## Install · 安装
+
+The Apple Silicon ZIP is ad hoc signed and **not notarized by Apple**. macOS may block it. Build from source below if you prefer or use an Intel Mac.
+
+1. 下载上方 ZIP，解压后将 MacSweep.app 拖入「应用程序」。
+2. 此版本仅有本地签名，未经 Apple 公证。如 macOS 拦截，请使用下方源码编译方式。
+3. 可用 `shasum -a 256 MacSweep-0.1.0-arm64.zip` 核对下载文件。
+
+SHA-256 · `aa943aa24cfe2aaeb88095c94f073e422e57c3bbd5f2a61c3497f85fb03617df`
 
 A native macOS menu bar utility for reviewing screenshots and downloads. Built with SwiftUI, AppKit and CryptoKit. The interface is in Simplified Chinese.
 

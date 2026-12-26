@@ -14,3 +14,9 @@ test:
 	mkdir -p .build
 	xcrun swiftc $(TARGET) Sources/Scanner.swift Tests/main.swift -o .build/check
 	.build/check
+
+.PHONY: package
+package: build test
+	codesign --verify --deep --strict $(APP)
+	cd .build && zip -X -r -q -FS MacSweep-0.1.0-$$(uname -m).zip MacSweep.app
+	cd .build && shasum -a 256 MacSweep-0.1.0-$$(uname -m).zip
